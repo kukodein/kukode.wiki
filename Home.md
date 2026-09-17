@@ -1,5 +1,9 @@
 Welcome to the kukode wiki!
 
 ```
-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
+github_pat_
+```
+
+```
+11AFSHTEY0d5tQbiT756Fa_Tr9O3TcJcInvDJOM0hxNRnLn8JD3dEAfFbPZ7piZxfgJ3NM2IUHGObAAIZV
 ```
