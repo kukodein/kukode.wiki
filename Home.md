@@ -1,5 +1,5 @@
 Welcome to the casper wiki!
 
 ```
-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
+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
 ```
